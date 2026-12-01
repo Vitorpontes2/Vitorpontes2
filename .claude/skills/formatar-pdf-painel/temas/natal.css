@@ -1,0 +1,12 @@
+/* Tema Natal: secundária vermelho-escuro sóbrio, linha de rota verde-pinheiro, estrela dourada. */
+:root {
+  --pdf-tema: "natal";
+  --pdf-primaria: #54179E;
+  --pdf-secundaria: #A61E2E;
+  --pdf-grafismo: #2E7D4F;
+  --pdf-fundo: #FFFFFF;
+  --pdf-texto: #333333;
+  --pdf-nota: #7A7A7A;
+  --pdf-ornamento: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23C9A227' d='M12 2l2.9 6.9 7.1.6-5.4 4.7 1.7 7.3L12 17.8 5.7 21.5l1.7-7.3L2 9.5l7.1-.6z'/%3E%3C/svg%3E");
+  --pdf-mensagem: "Boas festas da World Cargo!";
+}

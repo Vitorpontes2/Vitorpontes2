@@ -1,0 +1,12 @@
+/* Tema aniversário da empresa: realça as cores da marca, com um selo comemorativo. Ajuste o número de anos na mensagem. */
+:root {
+  --pdf-tema: "aniversario-empresa";
+  --pdf-primaria: #54179E;
+  --pdf-secundaria: #8338EC;
+  --pdf-grafismo: #BBDF47;
+  --pdf-fundo: #FFFFFF;
+  --pdf-texto: #333333;
+  --pdf-nota: #7A7A7A;
+  --pdf-ornamento: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%2354179E'/%3E%3Ccircle cx='12' cy='12' r='7' fill='none' stroke='%23E2FF75' stroke-width='1.5'/%3E%3C/svg%3E");
+  --pdf-mensagem: "World Cargo: XX anos imaginando e entregando.";
+}

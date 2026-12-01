@@ -1,0 +1,13 @@
+/* Modelo de tema sazonal: copie para temas/<data>.css e preencha.
+   Substitui apenas o bloco :root dentro de /* PDF-THEME */ no painel. */
+:root {
+  --pdf-tema: "<nome-do-tema>";
+  --pdf-primaria: #54179E;          /* não alterar: roxo institucional */
+  --pdf-secundaria: <cor>;          /* cor da data (H2, mensagem) */
+  --pdf-grafismo: <cor>;            /* linha de rota */
+  --pdf-fundo: #FFFFFF;
+  --pdf-texto: #333333;
+  --pdf-nota: #7A7A7A;
+  --pdf-ornamento: url("data:image/svg+xml,<svg ...>");  /* ou none */
+  --pdf-mensagem: "<frase curta, uma linha>";
+}
